@@ -29,7 +29,7 @@
       "key": "drpy_js_豆瓣",
       "name": "搜索 • 豆瓣",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/豆瓣.dual.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/豆瓣.js",
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0
@@ -64,7 +64,7 @@
       "key": "新闪雷",
       "name": "新闪雷 • MP4",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/新闪雷.dual.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/新闪雷.js",
       "header": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
       }
@@ -1894,28 +1894,25 @@
       "key": "drpy_js_360影视",
       "name": "官源 • 360",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/360影视.dual.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/360影视.js"
     },
     {
       "key": "drpy_js_百忙无果",
       "name": "官源 • 芒果",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/百忙无果.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/百忙无果.js"
     },
     {
       "key": "drpy_js_腾云驾雾",
       "name": "官源 • 腾讯",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/腾云驾雾.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/腾云驾雾.js"
     },
     {
       "key": "drpy_js_奇珍异兽",
       "name": "官源 • 爱奇艺",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/奇珍异兽.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/奇珍异兽.js"
     },
     {
       "key": "drpy_js_菜狗",
@@ -1928,8 +1925,7 @@
       "key": "drpy_js_优酷",
       "name": "官源 • 优酷",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/优酷.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/优酷.js"
     },
     {
       "key": "drpy_js_Anime1动畫",
@@ -1937,13 +1933,6 @@
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/Anime1动畫.js"
-    },
-    {
-      "key": "drpy_js_NT动漫",
-      "name": "动漫 • NT动漫",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/NT动漫.js"
     },
     {
       "key": "drpy_js_路漫漫",
@@ -2002,13 +1991,12 @@
       "key": "drpy_js_博看听书",
       "name": "听书 • 博看听书",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/博看听书.js",
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 1
-      },
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/博看听书.js"
+      }
     },
     {
       "key": "drpy_js_海洋听书",
@@ -2045,21 +2033,19 @@
       "key": "drpy_js_酷6网",
       "name": "聚合 • 酷6网",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "changeable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/酷6网.js"
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/酷6网.js",
+      "changeable": 0
     },
     {
       "key": "drpy_js_网易公版影像",
       "name": "聚合 • 网易公版",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/网易公版影像.js",
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 1.597
-      },
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/qist/tvbox/master/js/网易公版影像.js"
+      }
     },
     {
       "key": "push_agent",
