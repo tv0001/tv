@@ -109,7 +109,8 @@ def parse_list(text):
 
 
 def hls_segment(playlist_url, text):
-    """(segment_url, duration) near the live edge, following a master playlist once."""
+    """(segment_url, duration, vod) near the live edge, following a master playlist once.
+    vod：列表带 #EXT-X-ENDLIST，是一段录好的视频，不是直播。"""
     lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
     if any(ln.startswith("#EXT-X-STREAM-INF") for ln in lines):
         variant = next((ln for ln in lines if not ln.startswith("#")), None)
@@ -130,11 +131,18 @@ def hls_segment(playlist_url, text):
             duration = None
     if not segments:
         return None
-    return segments[-2] if len(segments) > 1 else segments[0]
+    vod = "#EXT-X-ENDLIST" in lines
+    return (*(segments[-2] if len(segments) > 1 else segments[0]), vod)
 
 
-def speed_test(url):
-    """{"ok", "speedup" or "kbps", "note"} for one stream over a direct connection."""
+def is_live_progressive(head):
+    """非 HLS 的直播只认 FLV 和 MPEG-TS 流；mp4、swf 之类是一个文件，不是直播。"""
+    return head.startswith(b"FLV") or (len(head) > 188 and head[0] == 0x47 and head[188] == 0x47)
+
+
+def speed_test(url, live=False):
+    """{"ok", "speedup" or "kbps", "note"} for one stream over a direct connection.
+    live=True 时（测直播用）录播的 HLS 列表和非流媒体文件判为不可用；点播测速（cms_sources.py）不加这两条。"""
     try:
         final, body, secs = get(DIRECT, url, STREAM_TIMEOUT, 1024 * 1024, deadline=8)
     except Exception as e:
@@ -147,7 +155,9 @@ def speed_test(url):
             seg = hls_segment(final, body.decode("utf-8", "replace"))
             if not seg:
                 return {"ok": False, "note": "no segments"}
-            seg_url, duration = seg
+            seg_url, duration, vod = seg
+            if live and vod:
+                return {"ok": False, "note": "vod playlist"}
             # Abort once the download takes longer than the segment plays: that lags for sure.
             _, data, secs = get(DIRECT, seg_url, STREAM_TIMEOUT, 32 * 1024 * 1024, deadline=duration)
         except Exception as e:
@@ -158,6 +168,8 @@ def speed_test(url):
         speedup = duration / max(secs, 0.01)
         return {"ok": speedup >= MIN_SPEEDUP, "speedup": round(speedup, 1),
                 "kbps": int(len(data) * 8 / max(secs, 0.01) / 1000), "note": ""}
+    if live and not is_live_progressive(head):
+        return {"ok": False, "note": "not a live stream"}
     kbps = int(len(body) * 8 / max(secs, 0.01) / 1000)
     return {"ok": kbps >= MIN_PROGRESSIVE_KBPS, "speedup": round(kbps / 2000, 1),
             "kbps": kbps, "note": "progressive"}
@@ -229,7 +241,7 @@ def main():
     jobs = [(key, url) for key, urls in candidates.items() for url in urls]
     print(f"testing {len(jobs)} streams across {len(candidates)} channels (direct connection)...")
     with cf.ThreadPoolExecutor(max_workers=TEST_WORKERS) as pool:
-        tested = list(pool.map(lambda j: (j[0], j[1], speed_test(j[1])), jobs))
+        tested = list(pool.map(lambda j: (j[0], j[1], speed_test(j[1], live=True)), jobs))
 
     good, stats = {}, {}
     for key, url, res in tested:

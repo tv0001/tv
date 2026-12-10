@@ -95,12 +95,21 @@ def probe(api):
     return probe_once(api) or probe_once(api)
 
 
+def fetch_direct(url, timeout):
+    """和 check.fetch 一样，但绕过本机代理：电视盒子没有代理，只有翻墙才连得上的站点在电视上搜不出东西。"""
+    req = urllib.request.Request(check.normalize(url), headers={"User-Agent": check.UA})
+    start = time.monotonic()
+    with lives.DIRECT.open(req, timeout=timeout) as resp:
+        body = resp.read(check.MAX_BYTES + 1)
+        return resp.status, resp.geturl(), body, int((time.monotonic() - start) * 1000)
+
+
 def probe_once(api):
     """(ms, count, m3u8 地址, 前 5 个片名) when a real search answers; the addresses are the first episode of each result."""
     sep = "&" if "?" in api else "?"
     url = f"{api}{sep}ac=videolist&wd={urllib.parse.quote(KEYWORD)}&pg=1"
     try:
-        status, _, body, ms = check.fetch(url, timeout=TIMEOUT)
+        status, _, body, ms = fetch_direct(url, timeout=TIMEOUT)
         data = json.loads(body.decode("utf-8", errors="replace"))
         items = [x for x in data.get("list") or [] if isinstance(x, dict) and x.get("vod_name") and x.get("vod_id") not in (None, "")]
         if items and sum(bool(ADULT_TYPES.search(str(x.get("type_name") or ""))) for x in items) * 2 >= len(items):
