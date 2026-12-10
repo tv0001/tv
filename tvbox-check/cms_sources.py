@@ -114,6 +114,9 @@ def probe_once(api):
         items = [x for x in data.get("list") or [] if isinstance(x, dict) and x.get("vod_name") and x.get("vod_id") not in (None, "")]
         if items and sum(bool(ADULT_TYPES.search(str(x.get("type_name") or ""))) for x in items) * 2 >= len(items):
             return None
+        # 一半以上没有分类名的站没法按分类判断是不是成人站（实测有成人站就是这样绕过上面的检查），不收
+        if items and sum(not str(x.get("type_name") or "").strip() for x in items) * 2 >= len(items):
+            return None
         names = tuple(str(x.get("vod_name")) for x in items[:5])
         return (ms, len(items), [u for u in map(first_m3u8, items) if u], names) if status == 200 and items else None
     except Exception:

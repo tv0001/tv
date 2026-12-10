@@ -58,3 +58,22 @@ U酷影视	https://api.ukuapi88.com/api.php/provide/vod
 豪华资源	https://www.haohuazy.com/api.php/provide/vod
 优质资源	https://api.yyzy-tv.vip/inc/apijson.php
 虎牙资源站	https://huyazy.net/api.php/provide/vod/
+# 2026-12-10 从 GitHub 上的 MoonTV / LunaTV 配置（api_site）补充：只收直连能搜出结果、能放的，已排除成人站和第三方代理包装地址
+西瓜资源	https://caiji.xgzyapi.com/api.php/provide/vod
+量子资源	https://lzizy4.com/api.php/provide/vod/
+量子资源	https://lzizy2.com/api.php/provide/vod/
+量子资源	http://www.lzzy.tv/api.php/provide/vod/
+量子资源	http://lzizy.net/api.php/provide/vod/
+量子影视	https://lzzyapi.com/api.php/provide/vod/from/lzm3u8
+量子资源	https://lzizy5.com/api.php/provide/vod/
+非凡影视	http://ffzy5.tv/api.php/provide/vod
+电影天堂资源	https://api.dyttcj.com/api.php/provide/vod
+量子资源	https://lzizy3.com/api.php/provide/vod/
+非凡资源	https://www.ffzy.tv/api.php/provide/vod
+巨量资源	https://api.juliang.live/api/provide/vod
+如意资源	https://bycj.rytvapi.com/api.php/provide/vod/from/rym3u8
+非凡资源	http://ffzy4.tv/api.php/provide/vod/
+金鹰资源	https://jinyingzy.tv/api.php/provide/vod
+极影资源	https://www.jyzyapi.com/api.php/provide/vod
+HG资源	https://hong.hgyx.vip/api.php/provide/vod/
+非凡资源	https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json

@@ -5,169 +5,249 @@
    "name": "西瓜资源",
    "type": 1,
    "api": "https://xiguazy.tv/api.php/provide/vod/",
-   "ms": 991,
+   "ms": 603,
    "count": 20,
    "from": "牛虎",
-   "play": 11.9
+   "play": 14.8
   },
   {
    "key": "https://taopianapi.com/cjapi/mc/vod/json.html",
    "name": "❤淘片资源",
    "type": 1,
    "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-   "ms": 1997,
+   "ms": 2354,
    "count": 30,
    "from": "牛虎",
-   "play": 3.6
+   "play": 3.9
   },
   {
-   "key": "https://360zyzz.com/api.php/provide/vod",
-   "name": "360 资源",
+   "key": "https://360zy.com/api.php/provide/vod",
+   "name": "360zy",
    "type": 1,
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "ms": 1569,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 3.3
-  },
-  {
-   "key": "https://www.haohuazy.com/api.php/provide/vod",
-   "name": "豪华资源",
-   "type": 1,
-   "api": "https://www.haohuazy.com/api.php/provide/vod",
-   "ms": 1367,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 2.4
-  },
-  {
-   "key": "https://xkykmovie.com/api/maccms",
-   "name": "星光4K",
-   "type": 1,
-   "api": "https://xkykmovie.com/api/maccms",
-   "ms": 4882,
-   "count": 20,
-   "from": "qist jsm",
-   "play": 2.4
-  },
-  {
-   "key": "https://api.ffzyapi.com/api.php/provide/vod",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "ms": 2055,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 1.9
-  },
-  {
-   "key": "https://subocj.com/api.php/provide/vod",
-   "name": "速播┃资源",
-   "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod/",
-   "ms": 3124,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "ms": 8463,
    "count": 20,
    "from": "牛虎",
-   "play": 1.9
+   "play": 2.8
   },
   {
-   "key": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-   "name": "🌼金鹰┃资源🌼",
+   "key": "https://api.dyttcj.com/api.php/provide/vod",
+   "name": "电影天堂资源",
    "type": 1,
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-   "ms": 374,
-   "count": 20,
-   "from": "哈吉米备份",
-   "play": 1.8
-  },
-  {
-   "key": "https://api.ukuapi88.com/api.php/provide/vod",
-   "name": "U酷影视",
-   "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod",
-   "ms": 1411,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "ms": 2358,
    "count": 20,
    "from": "cms-candidates.tsv",
-   "play": 1.6
-  },
-  {
-   "key": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
-   "name": "❤光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-   "ms": 1342,
-   "count": 20,
-   "from": "牛虎",
-   "play": 1.1
-  },
-  {
-   "key": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "name": "优质资源",
-   "type": 1,
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "ms": 4296,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 1.1
-  },
-  {
-   "key": "https://api.apibdzy.com/api.php/provide/vod",
-   "name": "烂大街！",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "ms": 1281,
-   "count": 20,
-   "from": "哈吉米备份",
-   "play": 0.5
-  },
-  {
-   "key": "https://www.hongniuzy3.com/api.php/provide/vod",
-   "name": "红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-   "ms": 1618,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 0.5
-  },
-  {
-   "key": "https://huyazy.net/api.php/provide/vod",
-   "name": "虎牙资源站",
-   "type": 1,
-   "api": "https://huyazy.net/api.php/provide/vod/",
-   "ms": 1657,
-   "count": 20,
-   "from": "cms-candidates.tsv",
-   "play": 0.5
-  },
-  {
-   "key": "http://jinyingzy.com/provide/vod",
-   "name": "金鹰资源(切)",
-   "type": 1,
-   "api": "http://jinyingzy.com/provide/vod",
-   "ms": 1736,
-   "count": 20,
-   "from": "牛虎",
-   "play": 0.5
+   "play": 2.5
   },
   {
    "key": "https://lzizy1.com/api.php/provide/vod",
    "name": "量子资源",
    "type": 1,
    "api": "https://lzizy1.com/api.php/provide/vod",
-   "ms": 1962,
+   "ms": 4002,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 2.3
+  },
+  {
+   "key": "https://hong.hgyx.vip/api.php/provide/vod",
+   "name": "HG资源",
+   "type": 1,
+   "api": "https://hong.hgyx.vip/api.php/provide/vod/",
+   "ms": 1791,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 2.1
+  },
+  {
+   "key": "https://xkykmovie.com/api/maccms",
+   "name": "星光4K",
+   "type": 1,
+   "api": "https://xkykmovie.com/api/maccms",
+   "ms": 9727,
+   "count": 20,
+   "from": "qist jsm",
+   "play": 1.9
+  },
+  {
+   "key": "http://ffzy5.tv/api.php/provide/vod",
+   "name": "非凡影视",
+   "type": 1,
+   "api": "http://ffzy5.tv/api.php/provide/vod",
+   "ms": 660,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.8
+  },
+  {
+   "key": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+   "ms": 1627,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.7
+  },
+  {
+   "key": "https://360zyzz.com/api.php/provide/vod",
+   "name": "360 资源",
+   "type": 1,
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "ms": 2446,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.6
+  },
+  {
+   "key": "https://bycj.rytvapi.com/api.php/provide/vod/from/rym3u8",
+   "name": "如意资源",
+   "type": 1,
+   "api": "https://bycj.rytvapi.com/api.php/provide/vod/from/rym3u8",
+   "ms": 2613,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.5
+  },
+  {
+   "key": "https://api.guangsuapi.com/api.php/provide/vod",
+   "name": "🌼光速┃资源🌼",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "ms": 2960,
+   "count": 20,
+   "from": "哈吉米备份",
+   "play": 1.5
+  },
+  {
+   "key": "https://www.hongniuzy3.com/api.php/provide/vod",
+   "name": "红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+   "ms": 3495,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.4
+  },
+  {
+   "key": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "name": "优质资源",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "ms": 1974,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.2
+  },
+  {
+   "key": "https://api.juliang.live/api/provide/vod",
+   "name": "巨量资源",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "ms": 1283,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.1
+  },
+  {
+   "key": "https://jinyingzy.tv/api.php/provide/vod",
+   "name": "金鹰资源",
+   "type": 1,
+   "api": "https://jinyingzy.tv/api.php/provide/vod",
+   "ms": 1991,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.0
+  },
+  {
+   "key": "https://www.haohuazy.com/api.php/provide/vod",
+   "name": "豪华资源",
+   "type": 1,
+   "api": "https://www.haohuazy.com/api.php/provide/vod",
+   "ms": 2227,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.0
+  },
+  {
+   "key": "https://huyazy.net/api.php/provide/vod",
+   "name": "虎牙资源站",
+   "type": 1,
+   "api": "https://huyazy.net/api.php/provide/vod/",
+   "ms": 2322,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 1.0
+  },
+  {
+   "key": "https://subocj.com/api.php/provide/vod",
+   "name": "速播┃资源",
+   "type": 1,
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "ms": 7086,
+   "count": 20,
+   "from": "牛虎",
+   "play": 0.9
+  },
+  {
+   "key": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+   "name": "❤百度",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+   "ms": 3713,
+   "count": 20,
+   "from": "心魔直连",
+   "play": 0.8
+  },
+  {
+   "key": "https://api.ukuapi88.com/api.php/provide/vod",
+   "name": "U酷影视",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "ms": 7870,
+   "count": 20,
+   "from": "cms-candidates.tsv",
+   "play": 0.8
+  },
+  {
+   "key": "https://api.wujinapi.com/api.php/provide/vod",
+   "name": "♾️┃无尽┃采集",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "ms": 8401,
+   "count": 20,
+   "from": "牛虎",
+   "play": 0.8
+  },
+  {
+   "key": "https://www.jyzyapi.com/api.php/provide/vod",
+   "name": "极影资源",
+   "type": 1,
+   "api": "https://www.jyzyapi.com/api.php/provide/vod",
+   "ms": 639,
    "count": 20,
    "from": "cms-candidates.tsv",
    "play": 0.5
   },
   {
-   "key": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-   "name": "🌼虎牙┃采集🌼",
+   "key": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+   "name": "🐯虎牙┃采集",
    "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-   "ms": 2008,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/?ac=list",
+   "ms": 2334,
    "count": 20,
-   "from": "哈吉米备份",
+   "from": "牛虎",
+   "play": 0.5
+  },
+  {
+   "key": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "name": "魔都资源",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "ms": 3219,
+   "count": 20,
+   "from": "cms-candidates.tsv",
    "play": 0.5
   },
   {
@@ -175,59 +255,29 @@
    "name": "大众影视",
    "type": 1,
    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-   "ms": 2089,
+   "ms": 5686,
    "count": 20,
    "from": "牛虎",
    "play": 0.5
-  },
-  {
-   "key": "https://360zy.com/api.php/provide/vod",
-   "name": "360zy",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod",
-   "ms": 2110,
-   "count": 20,
-   "from": "牛虎",
-   "play": 0.5
-  },
-  {
-   "key": "https://api.wujinapi.com/api.php/provide/vod",
-   "name": "♾️┃无尽┃采集",
-   "type": 1,
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "ms": 2136,
-   "count": 20,
-   "from": "牛虎",
-   "play": 0.5
-  },
-  {
-   "key": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-   "name": "建安",
-   "type": 1,
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-   "ms": 13809,
-   "count": 20,
-   "from": "qist jsm",
-   "play": null
-  },
-  {
-   "key": "https://api.maoyanapi.top/api.php/provide/vod",
-   "name": "猫眼资源",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "ms": 1000,
-   "count": 30,
-   "from": "牛虎",
-   "play": 0.0
   },
   {
    "key": "https://api.zuidapi.com/api.php/provide/vod",
    "name": "最大资源",
    "type": 1,
    "api": "https://api.zuidapi.com/api.php/provide/vod",
-   "ms": 3174,
+   "ms": 3279,
    "count": 20,
    "from": "cms-candidates.tsv",
+   "play": 0.0
+  },
+  {
+   "key": "https://api.maoyanapi.top/api.php/provide/vod",
+   "name": "猫眼资源",
+   "type": 1,
+   "api": "https://api.maoyanapi.top/api.php/provide/vod",
+   "ms": 5191,
+   "count": 30,
+   "from": "牛虎",
    "play": 0.0
   }
  ]
