@@ -15,6 +15,7 @@ Run it on a machine on the same network as the TV box; results from a CI
 runner abroad would say nothing about lag at home.
 """
 import concurrent.futures as cf
+import hashlib
 import json
 import os
 import re
@@ -26,7 +27,7 @@ import urllib.request
 UA = "okhttp/3.12.0"
 LIST_TIMEOUT = 15
 STREAM_TIMEOUT = 6
-MAX_TESTED_PER_CHANNEL = 15  # about one try per source list
+MAX_TESTED_PER_CHANNEL = 30  # 15 时好线路常被全挂的列表挤掉名额（2026-12 实测湖南、北京卫视因此落选）
 KEEP_PER_CHANNEL = 3
 # Hosts whose streams were seen carrying inserted commercials (400-number health-product spots) across many
 # channels, while other hosts showed the clean programme at the same moment. Used only when nothing else exists.
@@ -34,7 +35,10 @@ AD_HOSTS = ("38.75.136.137",)
 # Streams that passed the speed test but showed the wrong picture when a frame was grabbed (another channel,
 # a test card, a local station, audio only). Found by eye in a frame-by-frame check; add to it when you spot more.
 BAD_STREAMS = ("event.pull.hebtv.com", "p2.bdstatic.com", "live.zohi.tv", "l.cztvcloud.com",
-               "piccpndks.v.kcdnvip.com/audio", "218.84.12.186:8001")
+               "piccpndks.v.kcdnvip.com/audio", "218.84.12.186:8001",
+               "stream2.jlntv.cn/baicheng")  # 2026-12-10：标成山西卫视，实际是吉林白城「新闻·综合」
+# 同一个频道的不同叫法：判断「同一段内容挂在不同频道下」时当成一个频道
+SAME_CHANNEL = {"中国农林卫视": "农林卫视", "陕西农林卫视": "农林卫视", "福建海峡卫视": "海峡卫视"}
 MIN_SPEEDUP = 1.5        # segment must download 1.5x faster than it plays
 MIN_PROGRESSIVE_KBPS = 1500  # for non-HLS streams we can only measure throughput
 TEST_WORKERS = 6         # low on purpose: parallel downloads share the line and skew speed
@@ -167,12 +171,29 @@ def speed_test(url, live=False):
             return {"ok": False, "note": "segment too small"}
         speedup = duration / max(secs, 0.01)
         return {"ok": speedup >= MIN_SPEEDUP, "speedup": round(speedup, 1),
-                "kbps": int(len(data) * 8 / max(secs, 0.01) / 1000), "note": ""}
+                "kbps": int(len(data) * 8 / max(secs, 0.01) / 1000), "note": "",
+                "sha": hashlib.sha1(data).hexdigest()}
     if live and not is_live_progressive(head):
         return {"ok": False, "note": "not a live stream"}
     kbps = int(len(body) * 8 / max(secs, 0.01) / 1000)
     return {"ok": kbps >= MIN_PROGRESSIVE_KBPS, "speedup": round(kbps / 2000, 1),
-            "kbps": kbps, "note": "progressive"}
+            "kbps": kbps, "note": "progressive", "sha": hashlib.sha1(body).hexdigest()}
+
+
+def drop_repeats(tested):
+    """广告、轮播片、「无信号」占位画面：同一段内容挂在不同频道名下（真频道各自编码，分片不会一模一样）。
+    把这些线路改成不可用，返回被去掉的 (频道, 地址)。tested 是 [(频道, 地址, speed_test 结果)]。"""
+    owners = {}
+    for key, _, res in tested:
+        if res.get("sha"):
+            owners.setdefault(res["sha"], set()).add(SAME_CHANNEL.get(key, key))
+    dropped = []
+    for key, url, res in tested:
+        if res.get("sha") and len(owners[res["sha"]]) > 1:
+            if res["ok"]:
+                dropped.append((key, url))
+            res["ok"], res["note"] = False, "same content as other channels"
+    return dropped
 
 
 def read_sources(path):
@@ -243,6 +264,9 @@ def main():
     with cf.ThreadPoolExecutor(max_workers=TEST_WORKERS) as pool:
         tested = list(pool.map(lambda j: (j[0], j[1], speed_test(j[1], live=True)), jobs))
 
+    repeats = drop_repeats(tested)
+    print(f"dropped {len(repeats)} streams whose content repeats under other channels (ads / placeholders)")
+
     good, stats = {}, {}
     for key, url, res in tested:
         st = stats.setdefault(origin[url], [0, 0])
@@ -253,7 +277,7 @@ def main():
     print("\npassed / tested per list:")
     for name, (n, ok) in sorted(stats.items(), key=lambda kv: -kv[1][1]):
         print(f"  {ok:>3}/{n:<3} {name}")
-    lines, report = [], {"channels": {}, "missing": []}
+    lines, report = [], {"channels": {}, "missing": [], "repeats": [f"{k},{u}" for k, u in repeats]}
     groups = [("央视", [k for k in candidates if k.startswith("CCTV")]),
               ("卫视", [k for k in candidates if not k.startswith("CCTV")])]
     for group, keys in groups:

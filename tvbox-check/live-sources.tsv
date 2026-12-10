@@ -1,16 +1,24 @@
 # build_lives.py 的频道来源：从这些列表里收集央视、卫视频道，再逐个直连测速。
-# 顺序决定每个频道 15 次测速名额先分给谁，把抽样通过率高的放前面
+# 顺序决定每个频道的测速名额先分给谁，按实测通过率从高到低排（2026-12-10 两轮直连测速）
 Supprise0901 TVBox_live	https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
-Guovin iptv-api	https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 vbskycn	https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
-iptv-org 中国	https://iptv-org.github.io/iptv/countries/cn.m3u
 Collect-IPTV	https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u
+# 2026-12-10 新增，从 GitHub 上近期还在更新的直播源仓库里挑的（只收公网 http 地址的列表，不收组播 / 别人家宽带上的 udpxy）
+yyyr-otz iptv-api	https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/output/ipv4/result.m3u
+TREEWE1 iptv-api	https://raw.githubusercontent.com/TREEWE1/iptv-api/master/output/ipv4/result.m3u
+wnhhh iptv-list	https://raw.githubusercontent.com/wnhhh/iptv-list/main/iptv.m3u
+Guovin iptv-api	https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 ChinaIPTV	https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
-YanG Gather	https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-suxuang ipv4	https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-YueChan Live	https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
-Kimentanm aptv	https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-BurningC4 IPTV	https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
-wwb521 live	https://raw.githubusercontent.com/wwb521/live/main/tv.m3u
 3377 IPTV	https://raw.githubusercontent.com/3377/IPTV/master/output/result.m3u
+wwb521 live	https://raw.githubusercontent.com/wwb521/live/main/tv.m3u
+suxuang ipv4	https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 Guovin iptv-api txt	https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt
+YanG Gather	https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+# 2026-12-10 去掉：测速一条都没通过、拉不到内容，或者没有一条线路入选
+# YueChan Live	https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+# Kimentanm aptv	https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+# BurningC4 IPTV	https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+# iptv-org 中国	https://iptv-org.github.io/iptv/countries/cn.m3u
+# zhi35 iptv	https://raw.githubusercontent.com/zhi35/iptv/master/iptv.m3u
+# yifoo autoiptv	https://raw.githubusercontent.com/yifoo/autoiptv/main/live_sources.m3u
+# ANOKO1122 iptv-zb-zy	https://raw.githubusercontent.com/ANOKO1122/iptv-zb-zy/main/output/ipv4/result.m3u
