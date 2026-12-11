@@ -35,7 +35,13 @@ TIMEOUT = 10
 PLAY_SAMPLES = 2  # 每个站点测几部片子的播放速度，取最快的一部（一部片子的 CDN 偶尔慢不代表整个站点慢）
 SMOOTH = 1.5      # 分片下载速度至少是播放速度的这么多倍才算流畅，和 build_lives.py、App 里的测速一样
 # 成人站：搜索结果一半以上落在这些分类里就丢掉。主流站搜「爱」也会混进几部伦理片（实测最多 3/20），所以按比例判断
-ADULT_TYPES = re.compile(r"伦理|倫理|成人|福利|情色|色情|无码|有码|自拍|偷拍|探花|麻豆|AV|里番|三级|乱伦|主播|黑料|写真")
+ADULT_TYPES = re.compile(r"伦理|倫理|成人|福利|情色|色情|无码|有码|自拍|偷拍|探花|麻豆|AV|里番|三级|乱伦|主播|黑料|写真|激情|抖阴|传媒|门事件|SWAG|素人|搭讪|女优|人妻|巨乳|制服|丝袜|萝莉|吃瓜|反差|熟女|调教|中出", re.I)
+# 分类名起得像正经站的成人站，片名会露馅：一条结果的分类或片名命中任一个都算成人条目
+ADULT_TITLES = re.compile(r"性爱|内射|啪啪|做爱|口交|潮吹|自慰|淫|爆肛|无码|中出|巨乳|迷奸|调教|一本道|carib", re.I)
+
+
+def is_adult(item):
+    return bool(ADULT_TYPES.search(str(item.get("type_name") or "")) or ADULT_TITLES.search(str(item.get("vod_name") or "")))
 
 
 def load_config(url):
@@ -112,7 +118,7 @@ def probe_once(api):
         status, _, body, ms = fetch_direct(url, timeout=TIMEOUT)
         data = json.loads(body.decode("utf-8", errors="replace"))
         items = [x for x in data.get("list") or [] if isinstance(x, dict) and x.get("vod_name") and x.get("vod_id") not in (None, "")]
-        if items and sum(bool(ADULT_TYPES.search(str(x.get("type_name") or ""))) for x in items) * 2 >= len(items):
+        if items and sum(map(is_adult, items)) * 2 >= len(items):
             return None
         # 一半以上没有分类名的站没法按分类判断是不是成人站（实测有成人站就是这样绕过上面的检查），不收
         if items and sum(not str(x.get("type_name") or "").strip() for x in items) * 2 >= len(items):

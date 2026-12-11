@@ -77,3 +77,18 @@ U酷影视	https://api.ukuapi88.com/api.php/provide/vod
 极影资源	https://www.jyzyapi.com/api.php/provide/vod
 HG资源	https://hong.hgyx.vip/api.php/provide/vod/
 非凡资源	https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json
+# 2026-12-11 已有品牌的其他镜像：主域名直连搜不出时（实测量子1、非凡5 会整段时间不应答）还有备用的；新收的站经直连搜索、成人过滤和播放测速
+量子资源	https://lzizy8.com/api.php/provide/vod
+非凡资源	http://ffzy3.tv/api.php/provide/vod
+红牛资源	https://www.hongniuzy4.com/api.php/provide/vod
+极影资源	https://jyzyapi.com/api.php/provide/vod
+豪华资源	https://haohuazy.com/api.php/provide/vod/
+猫眼资源	https://maoyanzy.com/api.php/provide/vod
+# 2026-12-11 从 thevip001/tvbox-agg 等 25 个仓库补充：直连连测 3 轮平均都在 2.7x 以上；已查过不是成人站。
+# 暴风（含 DD）的片子中间插 /video/adjump/ 广告，订阅 rules 里的「暴风广告」规则会删掉；QL 用的是西瓜的 CDN，极速和豪华是同一个后台
+QL影视	https://www.qlys.cc/api.php/provide/vod
+极速资源	https://jisuzy.com/api.php/provide/vod
+暴风资源	https://apibfzy.com/api.php/provide/vod
+暴风资源	https://bfzy2.tv/api.php/provide/vod
+MJ资源	https://mujiziyuan00.com/api.php/provide/vod
+DD资源	https://dd.jzcbed.xyz/api.php/provide/vod
