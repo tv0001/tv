@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分类浏览的表头：标题、筛选行、状态。作为海报网格的第一项（占满一行），往下翻时一起滚走。
+     电视上焦点在海报里时筛选行收起，只在标题旁留一个写着当前条件的摘要按钮（BrowseActivity.setExpanded） -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="分类筛选"
+            android:textAppearance="@style/TextAppearance.TvPlayer.Headline" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/filterSummary"
+            style="@style/Widget.TvPlayer.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:textSize="14sp"
+            android:visibility="gone"
+            app:icon="@drawable/ic_tune"
+            app:iconSize="18dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/filterRows"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="vertical" />
+
+    <TextView
+        android:id="@+id/browseStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textAppearance="@style/TextAppearance.TvPlayer.Caption" />
+
+</LinearLayout>

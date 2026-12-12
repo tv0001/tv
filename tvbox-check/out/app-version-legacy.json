@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tv0001/tv/main/tv-player/releases/TV-Player-1.0.43-legacy.apk",
-  "sha256": "62a17a6b69971baf48a3aba2d8315dff0da239ce00159d1ca6c94088d982f84d",
-  "size": 5268033,
-  "notes": "电视遥控器：直播上键上一个台、下键下一个台；点播全屏打开控制栏时焦点在当前集上，「下、右、确认」就是下一集，小米等只有方向键的遥控器也好换集；上一集 / 下一集键、点播时的频道 +/- 直接换集；详情页 10 秒没操作、正在播放时自动全屏。jar 爬虫站点：配了校验值却取不到时不放行；本地代理拒绝浏览器里网页发来的请求。",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tv0001/tv/main/tv-player/releases/TV-Player-1.0.44-legacy.apk",
+  "sha256": "8188a32a9bd13684164390bbf9a68d1ec7b506b3eed336b4d749ba4d8124898c",
+  "size": 5267977,
+  "notes": "电视搜索：去掉首字母键盘，改用系统输入法，遥控器确认键打开；打字时输入法不再占满全屏，搜索联想留在上方，收起输入法就能选；按搜索时搜输入的原文。电视分类筛选：筛选收成一行摘要，海报占满屏幕，按确认或从第一排海报按上键展开；底部不再有黑边。",
   "force": false
 }
