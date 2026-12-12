@@ -35,7 +35,7 @@
             android:layout_weight="1"
             android:background="@null"
             android:hint="@string/search_hint"
-            android:imeOptions="actionSearch"
+            android:imeOptions="actionSearch|flagNoExtractUi"
             android:importantForAutofill="no"
             android:inputType="text"
             android:maxLines="1"
@@ -74,15 +74,6 @@
             app:tint="@color/on_surface_variant" />
 
     </LinearLayout>
-
-    <!-- 电视上的首字母键盘：搜索框有焦点时出现（SearchFragment.buildKeyboard） -->
-    <GridLayout
-        android:id="@+id/keyboard"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:columnCount="10"
-        android:visibility="gone" />
 
     <!-- 搜索联想：输入时出现，点一个直接搜 -->
     <HorizontalScrollView

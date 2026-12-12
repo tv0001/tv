@@ -69,7 +69,6 @@
 | 续播提示 | `PlayActivity.setupResumeTip` | 画面左下角深色胶囊，「从头播放」用强调色文字；控制栏出来时收起，免得压在进度条上 |
 | 海报进度条、占位 | `item_vod.xml` 的 `watched`、`progress_poster.xml`、`bg_poster_placeholder.xml` | 进度线 3dp 圆头，底轨半透明白、已看部分强调色，贴海报底边；没海报时深灰底加淡胶片图标 |
 | 下一集提示 | `view_next_episode.xml`（挂在 PlayerView 最上层，右上角） | 半透明卡片；手机带「立即播放 / 取消」按钮，电视只写「确认键立即播放 · 返回键取消」（按钮拿不到焦点）；电视控制栏打开时先藏起来 |
-| 电视首字母键盘 | `item_key.xml`（次要按钮）、`item_key_primary.xml`（「搜索」，主要按钮） | 搜索框获焦时出现在它下面，一排 10 键；联想在键盘下面，打字时键位不跳 |
 | 弹窗 | `MaterialAlertDialogBuilder` | 标题说清楚要做什么，确认按钮写动作本身（"清空""移除"），不用"确定" |
 
 ## Android 平台规则
