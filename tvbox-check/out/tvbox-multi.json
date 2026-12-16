@@ -1,6 +1,10 @@
 {
   "urls": [
     {
+      "name": "王小二",
+      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/"
+    },
+    {
       "name": "qist jsm",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
     },
@@ -19,6 +23,10 @@
     {
       "name": "Ray",
       "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "http://我不是.摸鱼儿.top"
     },
     {
       "name": "qist js",
@@ -59,10 +67,6 @@
     {
       "name": "香雅情yydf",
       "url": "https://raw.githubusercontent.com/yydfys/yydf/main/XYQTVBox/xyq.json"
-    },
-    {
-      "name": "小马",
-      "url": "https://szyyds.cn/tv/x.json"
     },
     {
       "name": "挺好",
