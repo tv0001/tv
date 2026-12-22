@@ -1,10 +1,6 @@
 {
   "urls": [
     {
-      "name": "王小二",
-      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/"
-    },
-    {
       "name": "qist jsm",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
     },
@@ -55,10 +51,6 @@
     {
       "name": "哈吉米备份",
       "url": "https://raw.githubusercontent.com/lubin776/tvbox-api-backup/main/tvbox/哈吉米.json"
-    },
-    {
-      "name": "王二小new",
-      "url": "http://new.xn--4kq62z5rby2qupq9ub.top/"
     },
     {
       "name": "凯速",
